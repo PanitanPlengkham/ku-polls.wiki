@@ -8,4 +8,4 @@
 
 [Iteration 2 plan](https://github.com/PanitanPlengkham/ku-polls/wiki/Iteration-2-plan)
 
-[Iteration 3 plan](https://github.com/PanitanPlengkham/polls/wiki/Iteration-3-plan)
+[Iteration 3 plan](https://github.com/PanitanPlengkham/ku-polls/wiki/Iteration-3-plan)
